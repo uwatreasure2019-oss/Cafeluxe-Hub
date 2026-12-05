@@ -1,0 +1,819 @@
+.header1 {
+    background: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    opacity: 0.7;
+    color: brown;
+    border-bottom: 1px solid brown;
+    padding-left: 10px;
+}
+
+
+.body{
+    background-color:white;
+    text-align: center;
+}
+
+.hero{
+    position: relative;
+    height: 100vh;
+    overflow: absolute;
+}
+
+.hero-video{
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.4);
+}
+
+.hero-content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+    color: white;
+}
+
+
+.pre{
+    padding: 20px;
+}
+.h1{
+    font-style: italic;
+    font-family: cursive;
+    font-size: 50px;
+    font-weight: lighter;
+}
+.h2{
+     font-family: cursive;
+    font-weight: bolder;
+}
+.blue{
+    color: black;
+    font-family: cursive;
+    font-weight: lighter;
+    width: 70%;
+    margin: auto;
+    font-size: 20px;
+    line-height: 1.8;
+}
+.div{
+    margin: 100px;
+}
+
+
+
+.div2{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+
+.para{
+
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+     font-weight: lighter; 
+     font-size: 20px;
+    line-height: 1.8;
+    margin: auto;
+    text-transform: inherit;
+}
+.button{
+  background-color: beige;
+  border-radius: 7px; 
+}
+.h3{
+    font-family: cursive;
+    text-align: center;
+}
+.h4{
+    font-family: cursive;
+    text-align: center;
+}
+
+.td1{
+    padding: 40px;
+    text-align: center;
+}
+.p2{
+    font-family: cursive;
+}
+.ph5{
+    font-family: cursive;
+    font-weight: lighter;
+    text-align: center;
+    width: 70%;
+    margin: auto;
+    font-size: 20px;
+    line-height: 1.8;
+}
+.td2{
+    padding: 20px;
+    text-align: center;
+}
+.b2{
+    background-color: beige;
+    border-radius: 8px;
+    margin: 20px;
+    flex-direction: column;
+}
+.fname{
+    border-radius: 8px;
+}
+
+
+input{
+    border-radius: 30px;
+    background-color: white;
+    border: 1px solid black;
+}
+select{
+  border-radius:30px ;
+    background-color: white;
+    border: 1px solid black;   
+}
+.btn{
+  background: beige;
+  border-radius: 20px;
+  border: none;
+  padding: 14px 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.btn:hover {
+    background: beige;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+.pic {
+    width: 300px;
+    height: 280px;
+    object-fit: cover;
+    transition: 0.4s ease;
+    border-radius: 10px;
+}
+
+.pic:hover {
+    transform: scale(1.1);
+
+}
+
+.pick1 {
+      width: 200px;
+    height: 280px;
+    object-fit: cover;
+    transition: 0.4s ease;
+    border-radius: 0;
+}
+.pick1:hover {
+    border-radius: 50%;
+
+}
+.footer {
+    background-color:black;
+    color: whitesmoke;
+}
+
+
+.btn2 {
+    display: inline-block;
+    padding: 10px 30px;
+    background: #fff4d6;
+    color: #222;
+    text-decoration: none;
+    border-radius: 40px;
+    font-size: 22px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn2:hover {
+    background: white;
+}
+
+
+.pic4 {
+    width: 3000px;
+    height: 400px;
+    object-fit: cover;
+    transition: 0.4s ease;
+}
+
+.div3{
+    display: flex;
+    align-items: right;
+    gap: 40px;
+    padding: 30px;
+}
+
+
+.slide{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    flex-shrink: 0;
+    padding: 30px;
+    background-color: aliceblue;
+}
+
+.slide img{
+    width: 50%;
+    height: 700px;
+    object-fit: cover;
+}
+
+.content{
+    width: 50%;
+    padding: 30px;
+}
+
+
+ OUTER BORDER 
+.card{
+    width:70px;
+    border:10px solid whitesmoke;
+    padding:30px 30px;
+    background-color:white;
+    text-align:center;
+    height: 600px;
+    flex: 1;
+    margin: 20px;
+}
+
+/* INNER BORDER */
+.image-box{
+    padding:20px;
+    margin: 30px;
+     border:1px solid gray;
+     height: 520px;
+     width: 100%;
+     overflow: hidden;
+}
+
+.image-box img{
+    width:100%;
+     height: 420px;
+    display:block;
+   object-fit: cover;
+}
+.reviews{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 30px;
+}
+
+.COFPASMENU{
+
+    color: black;
+       width: 100%;
+       padding: 30px;
+}
+
+.bold{
+    font-size: 36px;
+}
+
+
+
+.menu{
+    background-color: whitesmoke;
+}
+
+
+.team{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.card2{
+    width:500px;
+    text-align:center;
+}
+
+.card2 img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+}
+
+.card2 h2{
+    margin-top:20px;
+}
+
+.card2 p{
+    line-height:1.8;
+    color:#555;
+}
+
+.card2 button{
+    background:#555;
+    color:whitesmoke;
+    border:none;
+    padding:15px 30px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:18px;
+}
+.card2 button:hover {
+    background: #555;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+.width{
+    background-color: bisque;
+}
+
+
+
+
+
+
+
+.moving-coffee {
+    width: 100%;
+    overflow: hidden;
+    padding: 5px 0;
+    background-color: white;
+}
+
+.coffee-track {
+    display: flex;
+    gap: 35px;
+    width: max-content;
+    animation: moveCoffee 20s linear infinite;
+}
+
+.coffee-item {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.coffee-item img {
+    width: 80px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+}
+
+/* Product name */
+.coffee-item span {
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 3px 7px;
+    border-radius: 3px;
+    
+    font-size: 10px;
+    white-space: nowrap;
+
+    opacity: 0;
+    transition: 0.3s;
+}
+
+/* Show name when pointer is on picture */
+.coffee-item:hover span {
+    opacity: 1;
+}
+.coffee-item:hover {
+    transform: scale(1.2);
+
+}
+
+
+@keyframes moveCoffee {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+
+.id{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman';
+ font-size: 36px;
+}
+
+
+
+
+
+
+
+
+
+
+/* ==============================
+   COFFEE COLLECTION
+================================ */
+
+.coffee-collection {
+    background: #ffffff;
+    color: #171717;
+    padding: 70px 0 60px;
+    overflow: hidden;
+}
+
+.collection-heading {
+    text-align: center;
+    padding: 0 20px;
+    margin-bottom: 45px;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    color: #90632e;
+    margin-bottom: 15px;
+}
+
+.collection-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 45px);
+    margin-bottom: 15px;
+}
+
+.collection-heading > p:last-child {
+    color: #666666;
+    line-height: 1.7;
+}
+
+/* PRODUCT ROW */
+
+.product-track {
+    display: grid;
+    grid-auto-columns: calc((100% - 60px) / 4);
+    grid-auto-flow: column;
+    gap: 20px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    padding: 0 20px 20px;
+
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    scrollbar-color: #777 #eeeeee;
+}
+
+/* INDIVIDUAL PRODUCT CARD */
+
+.product-card {
+    border-left: 1px solid #222222;
+    padding: 0 15px 10px;
+
+    min-width: 0;
+    scroll-snap-align: start;
+
+    display: flex;
+    flex-direction: column;
+
+    transition: background 0.3s;
+}
+
+.product-card:hover {
+    background: #faf8f5;
+}
+
+/* PRODUCT IMAGE */
+
+.product-image {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    margin-bottom: 10px;
+    background:blue;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.04);
+}
+
+/* PRODUCT NAME */
+
+.product-card h3 {
+    font-size: 17px;
+    line-height: 1.5;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+/* PRICE */
+
+.product-card .price {
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+/* DIVIDER */
+
+.product-card hr {
+    border: none;
+    border-top: 1px solid #222222;
+    margin-bottom: 10px;
+}
+
+/* PRODUCT INFORMATION */
+
+.product-details {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 12px 5px;
+
+    font-size: 15px;
+    line-height: 1.5;
+
+    margin-bottom: 20px;
+}
+
+.product-details span {
+    color: #222222;
+}
+
+.product-details p {
+    overflow-wrap: anywhere;
+}
+
+/* PRODUCT BUTTONS */
+
+.product-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.product-buttons button {
+    min-height: 45px;
+    padding: 10px 12px;
+
+    font-size: 14px;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+
+    transition: 0.3s;
+}
+
+.quick-add {
+    background: #171717;
+    color: #ffffff;
+    border: 1px solid #171717;
+}
+
+.quick-add:hover {
+    background: #604020;
+    border-color: #604020;
+}
+
+.more-info {
+    background: #ffffff;
+    color: #171717;
+    border: 1px solid #171717;
+}
+
+.more-info:hover {
+    background: #f0e8dc;
+}
+
+/* SHOPPING CART */
+
+.cart-summary {
+    max-width: 900px;
+    margin: 60px auto 0;
+    padding: 30px;
+    border: 1px solid #222222;
+}
+
+.cart-summary h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 20px;
+}
+
+.cart-summary h3 {
+    margin-top: 20px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #dddddd;
+}
+
+.cart-item button {
+    padding: 7px 10px;
+    cursor: pointer;
+}
+
+.checkout-button {
+    margin-top: 20px;
+    padding: 14px 22px;
+    border: none;
+    background: #171717;
+    color: white;
+    cursor: pointer;
+}
+
+.checkout-button:hover {
+    background: #604020;
+}
+
+/* PRODUCT INFORMATION POPUP */
+
+.info-modal {
+   
+
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    background: rgba(0, 0, 0, 0.7);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.info-box {
+    background: #ffffff;
+    color: #171717;
+
+    width: 100%;
+    max-width: 450px;
+
+    padding: 35px;
+    position: relative;
+}
+
+.info-box h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 20px;
+}
+
+.info-box p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.close-modal {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+
+    border: none;
+    background: none;
+
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .product-track {
+        grid-auto-columns: calc((100% - 20px) / 2);
+    }
+
+    .product-image {
+        height: 260px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .coffee-collection {
+        padding-top: 45px;
+    }
+
+    .product-track {
+        grid-auto-columns: 82%;
+        gap: 12px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .product-image {
+        height: 300px;
+    }
+
+    .product-card h3 {
+        font-size: 15px;
+    }
+
+    .product-details {
+        font-size: 14px;
+    }
+
+    .cart-summary {
+        margin: 40px 12px 0;
+        padding: 20px;
+    }
+}
+.demo{
+    font-size: smaller;
+    color: #90632e;
+}
+
+
+
+
+
+
+
+
+
+
+
+#coffee-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.coffee-card {
+    background: beige;
+    color:#4b2418 ;
+    padding: 20px;
+    border-radius: 12px;
+    width: 180px;
+}
+
+.coffee-card button {
+    background: #4b2418;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.home {
+    visibility: hidden;
+}
