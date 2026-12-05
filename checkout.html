@@ -3,29 +3,354 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>cart</title>
-    <link rel="stylesheet" href="../style.css">
-</head>
-<body style="background-color: beige;">
-   <h1 style=" text-align: justify;">
-    <strong>Review your cart</strong>
-    <br>1 item
-</h1> 
+    <title>Checkout | CaféLuxe Hub</title>
+    <link rel="stylesheet" href="style.css">
 
-<div style="text-align: center; display: flex; gap: 20px;">
-<img src="../images/expresso.jpg" width="300" height="300" style="margin: 1px;">
-<p style="font-family: cursive; font-weight: lighter; width: 50%; font-size: 20px;text-align: left;">
-    <strong> Chinese plain expresso</strong>
-</p>
-<P>
-    <strong>Total:</strong> ₦9000
-    </P>
-</div>
-<hr>
-<h3 style="text-align: center; color: beige;">
-    <a href="//wa.me/237069763016">
-   <button> proceed to checkout</button>
-   </a>
-</h3>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f6eee5;
+            color: #38271d;
+            font-family: Arial, sans-serif;
+        }
+
+        .checkout-header {
+            background: #3b2418;
+            color: white;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .checkout-header h2 {
+            font-family: Georgia, serif;
+            letter-spacing: 1px;
+        }
+
+        .checkout-header a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .checkout-container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .intro h1 {
+            font-family: Georgia, serif;
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+
+        .intro p {
+            color: #806b5a;
+        }
+
+        .checkout-content {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 30px;
+        }
+
+        .checkout-form,
+        .order-summary {
+            background: #fffaf5;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+        }
+
+        h2 {
+            font-family: Georgia, serif;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #d8c5b4;
+            border-radius: 6px;
+            background: white;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            border-color: #805333;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 90px;
+        }
+
+        .order-product {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e4d5c7;
+        }
+
+        .order-product img {
+            width: 90px;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .product-info h3 {
+            font-family: Georgia, serif;
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        .product-info p {
+            color: #806b5a;
+            font-size: 14px;
+        }
+
+        .price-row {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px 0;
+            font-size: 15px;
+        }
+
+        .total-row {
+            border-top: 1px solid #e4d5c7;
+            padding-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .place-order {
+            display: block;
+            width: 100%;
+            padding: 16px;
+            background: #6b4226;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 25px;
+            cursor: pointer;
+        }
+
+        .place-order:hover {
+            background: #3b2418;
+        }
+
+        .secure-note {
+            text-align: center;
+            font-size: 12px;
+            color: #806b5a;
+            margin-top: 15px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 25px;
+            color: #6b4226;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #3b2418;
+            color: #f6eee5;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+        @media (max-width: 750px) {
+            .checkout-content {
+                grid-template-columns: 1fr;
+            }
+
+            .checkout-header {
+                padding: 20px 5%;
+            }
+
+            .intro h1 {
+                font-size: 28px;
+            }
+
+            .checkout-form,
+            .order-summary {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="checkout-header">
+        <h2>☕ CaféLuxe Hub</h2>
+        <a href="menuu.html">Continue Shopping</a>
+    </header>
+
+    <main class="checkout-container">
+
+        <div class="intro">
+            <h1>Complete Your Order</h1>
+            <p>Almost there! Let's get your favourite coffee ready.</p>
+        </div>
+
+        <div class="checkout-content">
+
+            <section class="checkout-form">
+
+                <h2>Delivery Information</h2>
+
+                <form id="checkoutForm">
+
+                    <div class="form-group">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Delivery Address</label>
+                        <textarea id="address" placeholder="Enter your full delivery address" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="delivery">Delivery Preference</label>
+                        <select id="delivery" required>
+                            <option value="">Select a preference</option>
+                            <option>Standard Delivery</option>
+                            <option>Express Delivery</option>
+                            <option>Pickup</option>
+                        </select>
+                    </div>
+
+                </form>
+
+            </section>
+
+            <section class="order-summary">
+
+                <h2>Your Order</h2>
+
+                <div class="order-product">
+
+                    <img src="images/expresso.jpg" alt="Chinese Plain Espresso">
+
+                    <div class="product-info">
+                        <h3>Chinese Plain Espresso</h3>
+                        <p>Quantity: 1</p>
+                        <p>₦9,000</p>
+                    </div>
+
+                </div>
+
+                <div class="price-row">
+                    <span>Subtotal</span>
+                    <span>₦9,000</span>
+                </div>
+
+                <div class="price-row">
+                    <span>Delivery Fee</span>
+                    <span>To be confirmed</span>
+                </div>
+
+                <div class="price-row total-row">
+                    <span>Total</span>
+                    <span>₦9,000</span>
+                </div>
+
+                <button type="submit" form="checkoutForm" class="place-order">
+                    Place Order via WhatsApp
+                </button>
+
+                <p class="secure-note">
+                    Your delivery details will be sent to CaféLuxe Hub through WhatsApp.
+                </p>
+
+                <a href="menuu.html" class="back-link">
+                    ← Back to Menu
+                </a>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 CaféLuxe Hub. All Rights Reserved.</p>
+        <p>Made with love and coffee ☕</p>
+    </footer>
+
+    <script>
+        document.getElementById("checkoutForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const name = document.getElementById("fullname").value;
+            const email = document.getElementById("email").value;
+            const phone = document.getElementById("phone").value;
+            const address = document.getElementById("address").value;
+            const delivery = document.getElementById("delivery").value;
+
+            const message =
+                "Hello CaféLuxe Hub! I would like to place an order.\n\n" +
+                "Name: " + name + "\n" +
+                "Email: " + email + "\n" +
+                "Phone: " + phone + "\n" +
+                "Address: " + address + "\n" +
+                "Delivery Preference: " + delivery + "\n\n" +
+                "Product: Chinese Plain Espresso\n" +
+                "Quantity: 1\n" +
+                "Total: ₦9,000";
+
+            const whatsappURL = "https://wa.me/2347069763016?text=" + encodeURIComponent(message);
+
+            window.open(whatsappURL, "_blank");
+        });
+    </script>
+
 </body>
 </html>
